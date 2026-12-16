@@ -2,7 +2,7 @@
 
 Employee salary analysis with Python, Pandas, Matplotlib and Jupyter.
 
-Author: Your Name
+Author: Sneha
 
 ## Project structure
 
