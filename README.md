@@ -1,6 +1,10 @@
 # Week 1 Assessment - Python, Data and Git
 
+<<<<<<< HEAD
 Employee salary analysis of 8 employees across 4 departments.
+=======
+Employee salary analysis using Python, Pandas and Jupyter notebooks.
+>>>>>>> main
 
 Author: Sneha
 
