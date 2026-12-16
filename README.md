@@ -1,6 +1,6 @@
 # Week 1 Assessment - Python, Data and Git
 
-Employee salary analysis with Python, Pandas, Matplotlib and Jupyter.
+Employee salary analysis of 8 employees across 4 departments.
 
 Author: Sneha
 
